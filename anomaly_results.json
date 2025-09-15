@@ -1,0 +1,362 @@
+[
+    {
+        "timestamp": "2025-06-25T13:11:39.574265",
+        "zone_id": "zone_3",
+        "zone_name": "Restricted Zone 3",
+        "severity": "medium",
+        "is_anomaly": true,
+        "confidence": 0.84,
+        "anomaly_score": 0.68
+    },
+    {
+        "timestamp": "2025-06-25T13:11:39.746563",
+        "zone_id": "zone_3",
+        "zone_name": "Restricted Zone 3",
+        "severity": "medium",
+        "is_anomaly": true,
+        "confidence": 0.76,
+        "anomaly_score": 0.68
+    },
+    {
+        "timestamp": "2025-06-25T13:11:39.930592",
+        "zone_id": "zone_3",
+        "zone_name": "Restricted Zone 3",
+        "severity": "medium",
+        "is_anomaly": true,
+        "confidence": 0.67,
+        "anomaly_score": 0.69
+    },
+    {
+        "timestamp": "2025-06-25T13:12:10.082831",
+        "zone_id": "zone_2",
+        "zone_name": "Restricted Zone 2",
+        "severity": "medium",
+        "is_anomaly": true,
+        "confidence": 0.86,
+        "anomaly_score": 0.68
+    },
+    {
+        "timestamp": "2025-06-25T13:12:10.293475",
+        "zone_id": "zone_2",
+        "zone_name": "Restricted Zone 2",
+        "severity": "medium",
+        "is_anomaly": true,
+        "confidence": 0.83,
+        "anomaly_score": 0.68
+    },
+    {
+        "timestamp": "2025-06-25T13:12:10.560920",
+        "zone_id": "zone_2",
+        "zone_name": "Restricted Zone 2",
+        "severity": "medium",
+        "is_anomaly": true,
+        "confidence": 0.76,
+        "anomaly_score": 0.71
+    },
+    {
+        "timestamp": "2025-06-25T13:12:10.745936",
+        "zone_id": "zone_2",
+        "zone_name": "Restricted Zone 2",
+        "severity": "medium",
+        "is_anomaly": true,
+        "confidence": 0.78,
+        "anomaly_score": 0.7
+    },
+    {
+        "timestamp": "2025-06-25T13:12:10.974855",
+        "zone_id": "zone_2",
+        "zone_name": "Restricted Zone 2",
+        "severity": "medium",
+        "is_anomaly": true,
+        "confidence": 0.96,
+        "anomaly_score": 0.71
+    },
+    {
+        "timestamp": "2025-06-25T13:12:11.146243",
+        "zone_id": "zone_2",
+        "zone_name": "Restricted Zone 2",
+        "severity": "medium",
+        "is_anomaly": true,
+        "confidence": 0.93,
+        "anomaly_score": 0.72
+    },
+    {
+        "timestamp": "2025-06-25T13:12:12.683575",
+        "zone_id": "zone_2",
+        "zone_name": "Restricted Zone 2",
+        "severity": "medium",
+        "is_anomaly": true,
+        "confidence": 0.81,
+        "anomaly_score": 0.71
+    },
+    {
+        "timestamp": "2025-06-25T13:12:12.904330",
+        "zone_id": "zone_2",
+        "zone_name": "Restricted Zone 2",
+        "severity": "medium",
+        "is_anomaly": true,
+        "confidence": 0.8,
+        "anomaly_score": 0.72
+    },
+    {
+        "timestamp": "2025-06-25T13:12:13.106992",
+        "zone_id": "zone_2",
+        "zone_name": "Restricted Zone 2",
+        "severity": "medium",
+        "is_anomaly": true,
+        "confidence": 0.83,
+        "anomaly_score": 0.71
+    },
+    {
+        "timestamp": "2025-06-25T13:12:13.336426",
+        "zone_id": "zone_2",
+        "zone_name": "Restricted Zone 2",
+        "severity": "medium",
+        "is_anomaly": true,
+        "confidence": 0.84,
+        "anomaly_score": 0.73
+    },
+    {
+        "timestamp": "2025-06-25T13:12:13.336426",
+        "zone_id": "zone_2",
+        "zone_name": "Restricted Zone 2",
+        "severity": "medium",
+        "is_anomaly": true,
+        "confidence": 0.78,
+        "anomaly_score": 0.67
+    },
+    {
+        "timestamp": "2025-06-25T13:12:13.744531",
+        "zone_id": "zone_2",
+        "zone_name": "Restricted Zone 2",
+        "severity": "medium",
+        "is_anomaly": true,
+        "confidence": 0.84,
+        "anomaly_score": 0.74
+    },
+    {
+        "timestamp": "2025-06-25T13:12:13.744531",
+        "zone_id": "zone_2",
+        "zone_name": "Restricted Zone 2",
+        "severity": "medium",
+        "is_anomaly": true,
+        "confidence": 0.7,
+        "anomaly_score": 0.68
+    },
+    {
+        "timestamp": "2025-06-25T13:12:14.865946",
+        "zone_id": "zone_2",
+        "zone_name": "Restricted Zone 2",
+        "severity": "medium",
+        "is_anomaly": true,
+        "confidence": 0.63,
+        "anomaly_score": 0.73
+    },
+    {
+        "timestamp": "2025-06-25T13:12:15.792906",
+        "zone_id": "zone_2",
+        "zone_name": "Restricted Zone 2",
+        "severity": "medium",
+        "is_anomaly": true,
+        "confidence": 0.66,
+        "anomaly_score": 0.68
+    },
+    {
+        "timestamp": "2025-06-25T13:12:16.554973",
+        "zone_id": "zone_2",
+        "zone_name": "Restricted Zone 2",
+        "severity": "medium",
+        "is_anomaly": true,
+        "confidence": 0.76,
+        "anomaly_score": 0.69
+    },
+    {
+        "timestamp": "2025-06-25T13:12:16.734723",
+        "zone_id": "zone_2",
+        "zone_name": "Restricted Zone 2",
+        "severity": "medium",
+        "is_anomaly": true,
+        "confidence": 0.66,
+        "anomaly_score": 0.7
+    },
+    {
+        "timestamp": "2025-06-25T13:12:16.925883",
+        "zone_id": "zone_2",
+        "zone_name": "Restricted Zone 2",
+        "severity": "medium",
+        "is_anomaly": true,
+        "confidence": 0.66,
+        "anomaly_score": 0.69
+    },
+    {
+        "timestamp": "2025-06-25T13:12:17.280655",
+        "zone_id": "zone_2",
+        "zone_name": "Restricted Zone 2",
+        "severity": "medium",
+        "is_anomaly": true,
+        "confidence": 0.63,
+        "anomaly_score": 0.68
+    },
+    {
+        "timestamp": "2025-06-25T13:12:17.658655",
+        "zone_id": "zone_2",
+        "zone_name": "Restricted Zone 2",
+        "severity": "medium",
+        "is_anomaly": true,
+        "confidence": 0.63,
+        "anomaly_score": 0.68
+    },
+    {
+        "timestamp": "2025-06-25T13:12:18.642001",
+        "zone_id": "zone_2",
+        "zone_name": "Restricted Zone 2",
+        "severity": "medium",
+        "is_anomaly": true,
+        "confidence": 0.71,
+        "anomaly_score": 0.7
+    },
+    {
+        "timestamp": "2025-06-25T13:12:18.816218",
+        "zone_id": "zone_2",
+        "zone_name": "Restricted Zone 2",
+        "severity": "medium",
+        "is_anomaly": true,
+        "confidence": 0.7,
+        "anomaly_score": 0.69
+    },
+    {
+        "timestamp": "2025-06-25T13:12:24.923341",
+        "zone_id": "zone_2",
+        "zone_name": "Restricted Zone 2",
+        "severity": "medium",
+        "is_anomaly": true,
+        "confidence": 0.81,
+        "anomaly_score": 0.73
+    },
+    {
+        "timestamp": "2025-06-25T13:12:27.339303",
+        "zone_id": "zone_2",
+        "zone_name": "Restricted Zone 2",
+        "severity": "medium",
+        "is_anomaly": true,
+        "confidence": 0.66,
+        "anomaly_score": 0.67
+    },
+    {
+        "timestamp": "2025-06-25T13:12:27.718556",
+        "zone_id": "zone_2",
+        "zone_name": "Restricted Zone 2",
+        "severity": "medium",
+        "is_anomaly": true,
+        "confidence": 0.8,
+        "anomaly_score": 0.73
+    },
+    {
+        "timestamp": "2025-06-25T13:12:27.892448",
+        "zone_id": "zone_2",
+        "zone_name": "Restricted Zone 2",
+        "severity": "medium",
+        "is_anomaly": true,
+        "confidence": 0.77,
+        "anomaly_score": 0.72
+    },
+    {
+        "timestamp": "2025-06-25T13:12:28.064985",
+        "zone_id": "zone_2",
+        "zone_name": "Restricted Zone 2",
+        "severity": "medium",
+        "is_anomaly": true,
+        "confidence": 0.78,
+        "anomaly_score": 0.72
+    },
+    {
+        "timestamp": "2025-06-25T13:12:28.292604",
+        "zone_id": "zone_2",
+        "zone_name": "Restricted Zone 2",
+        "severity": "medium",
+        "is_anomaly": true,
+        "confidence": 0.87,
+        "anomaly_score": 0.73
+    },
+    {
+        "timestamp": "2025-06-25T13:12:28.292604",
+        "zone_id": "zone_2",
+        "zone_name": "Restricted Zone 2",
+        "severity": "medium",
+        "is_anomaly": true,
+        "confidence": 0.69,
+        "anomaly_score": 0.68
+    },
+    {
+        "timestamp": "2025-06-25T13:12:28.481421",
+        "zone_id": "zone_2",
+        "zone_name": "Restricted Zone 2",
+        "severity": "medium",
+        "is_anomaly": true,
+        "confidence": 0.66,
+        "anomaly_score": 0.67
+    },
+    {
+        "timestamp": "2025-06-25T13:12:37.432273",
+        "zone_id": "zone_2",
+        "zone_name": "Restricted Zone 2",
+        "severity": "medium",
+        "is_anomaly": true,
+        "confidence": 0.92,
+        "anomaly_score": 0.71
+    },
+    {
+        "timestamp": "2025-06-25T13:12:37.656887",
+        "zone_id": "zone_2",
+        "zone_name": "Restricted Zone 2",
+        "severity": "medium",
+        "is_anomaly": true,
+        "confidence": 0.95,
+        "anomaly_score": 0.71
+    },
+    {
+        "timestamp": "2025-06-25T13:12:37.888365",
+        "zone_id": "zone_2",
+        "zone_name": "Restricted Zone 2",
+        "severity": "medium",
+        "is_anomaly": true,
+        "confidence": 0.96,
+        "anomaly_score": 0.72
+    },
+    {
+        "timestamp": "2025-06-25T13:12:38.094928",
+        "zone_id": "zone_2",
+        "zone_name": "Restricted Zone 2",
+        "severity": "medium",
+        "is_anomaly": true,
+        "confidence": 0.9,
+        "anomaly_score": 0.72
+    },
+    {
+        "timestamp": "2025-06-25T13:12:38.270362",
+        "zone_id": "zone_2",
+        "zone_name": "Restricted Zone 2",
+        "severity": "medium",
+        "is_anomaly": true,
+        "confidence": 0.93,
+        "anomaly_score": 0.71
+    },
+    {
+        "timestamp": "2025-06-25T13:12:38.444313",
+        "zone_id": "zone_2",
+        "zone_name": "Restricted Zone 2",
+        "severity": "medium",
+        "is_anomaly": true,
+        "confidence": 0.9,
+        "anomaly_score": 0.72
+    },
+    {
+        "timestamp": "2025-06-25T13:12:38.636780",
+        "zone_id": "zone_2",
+        "zone_name": "Restricted Zone 2",
+        "severity": "medium",
+        "is_anomaly": true,
+        "confidence": 0.78,
+        "anomaly_score": 0.71
+    }
+]

@@ -1,0 +1,180 @@
+{
+  "confidence_threshold": 0.5,
+  "anomaly_threshold": 2,
+  "min_violations_for_anomaly": 3,
+  "anomaly_frequency_threshold": 0.5,
+  "video_zones": {
+    "fireball.mp4": [
+      {
+        "id": "zone_1",
+        "name": "Restricted Zone 1",
+        "type": "restricted",
+        "points": [
+          [
+            217,
+            100
+          ],
+          [
+            209,
+            550
+          ],
+          [
+            529,
+            653
+          ],
+          [
+            570,
+            253
+          ],
+          [
+            213,
+            100
+          ]
+        ]
+      },
+      {
+        "id": "zone_2",
+        "name": "Restricted Zone 2",
+        "type": "restricted",
+        "points": [
+          [
+            485,
+            809
+          ],
+          [
+            485,
+            629
+          ],
+          [
+            563,
+            616
+          ],
+          [
+            562,
+            798
+          ],
+          [
+            482,
+            811
+          ]
+        ]
+      },
+      {
+        "id": "zone_3",
+        "name": "Restricted Zone 3",
+        "type": "restricted",
+        "points": [
+          [
+            9,
+            535
+          ],
+          [
+            190,
+            564
+          ],
+          [
+            189,
+            780
+          ],
+          [
+            3,
+            782
+          ],
+          [
+            6,
+            543
+          ]
+        ]
+      },
+      {
+        "id": "zone_4",
+        "name": "Restricted Zone 4",
+        "type": "restricted",
+        "points": [
+          [
+            12,
+            253
+          ],
+          [
+            165,
+            248
+          ],
+          [
+            13,
+            153
+          ],
+          [
+            167,
+            129
+          ],
+          [
+            167,
+            250
+          ],
+          [
+            7,
+            253
+          ],
+          [
+            7,
+            166
+          ],
+          [
+            9,
+            155
+          ]
+        ]
+      }
+    ],
+    "Explosion.mp4": [
+      {
+        "id": "zone_1",
+        "name": "Restricted Zone 1",
+        "type": "restricted",
+        "points": [
+          [
+            69,
+            58
+          ],
+          [
+            146,
+            58
+          ],
+          [
+            152,
+            103
+          ],
+          [
+            82,
+            109
+          ]
+        ]
+      }
+    ],
+    "Assault.mp4": [
+      {
+        "id": "zone_1",
+        "name": "Restricted Zone 1",
+        "type": "restricted",
+        "points": [
+          [
+            149,
+            33
+          ],
+          [
+            220,
+            32
+          ],
+          [
+            224,
+            88
+          ],
+          [
+            151,
+            94
+          ]
+        ]
+      }
+    ]
+  }
+}
